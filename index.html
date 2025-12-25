@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- აქ ჰედერი დავამატე -->
+    <header class="main-header">
+        <div class="container">
+            <p class="header-left">
+                24/7 Professional Locksmithing Services
+            </p>
+            <p class="header-right">Call Us Anytime 123-456-7890</p>
+        </div>
+
+        <!-- ნავიც ჩაგიმატე -->
+        <nav class="main-nav">
+            <div class="a5">
+                <a href="./index.html" class="Benjis"><i class="fa-solid fa-key"></i>
+                    Benji’s Lock & Key</a>
+            </div>
+            <div class="a5">
+                <a href="./residental.html">Residential</a>
+                <a href="./Commercial.html">Commercial</a>
+                <a href="./automotive.html">Automotive</a>
+                <a href="./aboutus.html">About Us</a>
+                <a href="./contact.html">contact</a>
+            </div>
+        </nav>
+    </header>
+
+<div class="menu-btn" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="side-menu" class="side-menu">
+        <ul>
+            <li><a href="./residental.html">Residential</a></li>
+            <li><a href="./Commercial.html">Commercial</a></li>
+            <li><a href="./automotive.html">Automotive</a></li>
+            <li><a href="./aboutus.html">About Us</a></li>
+            <li><a href="./contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+    <script src="./script.js"></script>
+
+    <!-- მეინი დავამატე სტრუქტურისთვის -->
+
+    <main>
+        <div class="divfortextandpic">
+            <div class="container2">
+                <div class="text-position">
+                    <h1>
+                        Benji’s Lock & Key <br>
+                        24/7 Professional <br>
+                        Locksmith
+                    </h1>
+                    <p>
+                        We offer a complete range of locksmith <br> services and
+                        security solutions to commercial <br> and residential clients.
+                    </p>
+                    <a href="tel:1234567890" class="contact">
+                        Call Us 123-456-7890
+                    </a>
+                </div>
+            </div>
+
+            <div class="keyimage">
+                <img src="84770f_94cc7c4a6d7e433383c1139cf24ed1db~mv2.avif" alt="">
+            </div>
+        </div>
+
+
+        <!-- აქ გადაგიადგილე სერვისის დივი და მის მერე რომ მოდის რაღაცეები -->
+
+        <div class="services-section">
+            <div class="Services">
+                <h2>Our Most Popular Services</h2>
+                <h5>Fully licensed, bonded & insured</h5>
+            </div>
+
+            <div class="service-card service-card1">
+                <i class="fa fa-clock"></i>
+                <h3>24/7 Emergency Lockout Service</h3>
+                <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            </div>
+
+            <div class="service-card service-card2">
+                <i class="fa fa-steering-wheel"></i>
+                <h3>Automotive Services</h3>
+                <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            </div>
+
+            <div class="service-card service-card3">
+                <i class="fa fa-lock"></i>
+                <h3>Commercial & Residential Locks</h3>
+                <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            </div>
+
+            <div class="service-card service-card4">
+                <i class="fa fa-safe"></i>
+                <h3>Safes & Deadbolts</h3>
+                <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            </div>
+
+            <div class="service-card service-card5">
+                <i class="fa fa-fingerprint"></i>
+                <h3>Security Systems</h3>
+                <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            </div>
+        </div>
+
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>24/7 Locksmith Services</h1>
+                <p>Serving Clients in San Francisco <br> and the Bay Area</p>
+                <a href="tel:123-456-7890" class="call-btn">Call Us 123-456-7890</a>
+            </div>
+
+            <div class="hero-image">
+                <!-- <img src="./Lockpick.avif" alt="Locksmith Tools"> -->
+            </div>
+        </section>
+
+    </main>
+
+    <section class="expertise-section">
+    <div class="expertise-intro">
+        <div class="intro-left">
+            <h3>Our Areas of Expertise</h3>
+            <div class="circle-arrow-small">→</div>
+        </div>
+        <div class="intro-right">
+            <h4>Where We Can Help</h4>
+            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+        </div>
+    </div>
+
+    <div class="expertise-grid">
+        <div class="expertise-card">
+            <div class="icon"></div> <h5>Residential</h5>
+            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+        </div>
+
+        <div class="expertise-card">
+            <div class="icon"></div>
+            <h5>Commercial</h5>
+            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+        </div>
+
+        <div class="expertise-card">
+            <div class="icon"></div>
+            <h5>Automotive</h5>
+            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+        </div>
+    </div>
+</section>
+
+<section class="collage-section">
+    <div class="collage-container">
+        <div class="main-image">
+            <img src="c837a6_87a3c6b91a974be1844489eeadf14457~mv2.avif" alt="Modern door handle and lock">
+        </div>
+        
+        <div class="overlay-image">
+            <img src="c837a6_711e8a524ef94405901940e189a3684f~mv2.avif" alt="Locksmith picking a lock">
+        </div>
+    </div>
+</section>
+
+<section class="info-layout section-divider">
+    <div class="title-col">
+        <h3>What Makes Us Different?</h3>
+        <div class="circle-arrow">→</div>
+    </div>
+
+    <div class="text-col">
+        <p>
+            I'm a paragraph. Click here to add your own text and edit me. It’s easy. 
+            Just click “Edit Text” or double click me to add your own content and 
+            make changes to the font.
+        </p>
+    </div>
+</section>
+
+<section class="testimonials-section">
+    <h2 class="section-main-title">Testimonials</h2>
+
+    <div class="testimonial-row">
+        <div class="testimonial-name">Betty Downey</div>
+        <div class="testimonial-arrow">
+            <div class="arrow-circle">→</div>
+        </div>
+        <div class="testimonial-text">
+            “I'm a testimonial. Click to edit me and add text that says something nice about you and your services. Let your customers review you and tell their friends how great you are.”
+        </div>
+    </div>
+
+    <div class="testimonial-row">
+        <div class="testimonial-name">James T. O'Reilly</div>
+        <div class="testimonial-arrow">
+            <div class="arrow-circle">→</div>
+        </div>
+        <div class="testimonial-text">
+            “I'm a testimonial. Click to edit me and add text that says something nice about you and your services. Let your customers review you and tell their friends how great you are.”
+        </div>
+    </div>
+
+    <div class="testimonial-row">
+        <div class="testimonial-name">Tom & Mandy Levis</div>
+        <div class="testimonial-arrow">
+            <div class="arrow-circle">→</div>
+        </div>
+        <div class="testimonial-text">
+            “I'm a testimonial. Click to edit me and add text that says something nice about you and your services. Let your customers review you and tell their friends how great you are.”
+        </div>
+    </div>
+</section>
+
+ <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="key-icon"></span> Benji's Lock & Key
+            </div>
+
+            <div class="footer-info-wrapper">
+                <nav class="footer-nav">
+                    <a href="">Residential</a>
+                    <a href="#">Commercial</a>
+                    <a href="#">Automotive</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+                </nav>
+
+                <div class="footer-contact">
+                    <div class="contact-row">
+                        <span class="label">Phone.</span>
+                        <span class="value">123-456-7890</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="label">Email.</span>
+                        <span class="value">info@mysite.com</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="label">Follow Us.</span>
+                        <div class="social-icons">
+                            <a href="#" class="icon">🌐</a>
+                            <a href="#" class="icon">in</a>
+                            <a href="#" class="icon">f</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2035 by Benji's Lock & Key. Powered and secured by Wix</p>
+        </div>
+    </footer>
+</body>
+
+</html>
